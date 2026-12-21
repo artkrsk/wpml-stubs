@@ -26,7 +26,7 @@
     "php": ">=8.0",
     "php-stubs/woocommerce-stubs": "^11.0",
     "php-stubs/wordpress-stubs": "^6.9",
-    "php-stubs/wp-cli-stubs": "^2.12"
+    "php-stubs/wp-cli-stubs": "^3.0"
   },
   "require-dev": {
     "captainhook/captainhook": "^5.29.3",
