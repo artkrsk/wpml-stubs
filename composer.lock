@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "7cfd6c4bb57b80f94ea2187a13f12605",
+    "content-hash": "7532cf67cae333f2f840de9f2888386e",
     "packages": [
         {
             "name": "php-stubs/woocommerce-stubs",
