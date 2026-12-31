@@ -23,9 +23,17 @@ Add to your `phpstan.neon`:
 
 ```yaml
 parameters:
-    bootstrapFiles:
+    scanFiles:
         - vendor/php-stubs/wordpress-stubs/wordpress-stubs.php
         - vendor/arts/wpml-stubs/wpml-stubs.php
+```
+
+Use `scanFiles`, not `bootstrapFiles`: PHPStan runs bootstrap files as PHP, and some WPML classes extend Elementor and WooCommerce classes that aren't loaded.
+
+Then run PHPStan with a rule level and more memory than PHP's default 128 MB:
+
+```bash
+vendor/bin/phpstan analyse src --level=5 --memory-limit=1G
 ```
 
 ## Generating Stubs
